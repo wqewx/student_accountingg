@@ -1,0 +1,41 @@
+﻿<Window x:Class="yp.EditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:yp"
+        mc:Ignorable="d"
+        Title="Редактирование" Height="550" Width="500"
+        Background="#c8eff7">
+    <StackPanel Margin="20">
+        <TextBlock Text="Редактировать"
+                   FontSize="22"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0,10,0,10"/>
+        
+        <TextBlock Text="ФИО Студента"/>
+        <TextBox x:Name="FIO"/>
+
+        <TextBlock Text="Группа"/>
+        <TextBox x:Name="Group"/>
+
+        <TextBlock Text="Номер зачётки"/>
+        <TextBox x:Name="Number"/>
+
+        <TextBlock Text="Средний балл"/>
+        <TextBox x:Name="Avg"/>
+
+        <TextBlock Text="Форма обучения"/>
+        <ComboBox x:Name="Form">
+            <ComboBoxItem Content="Выберите форму обучения" IsSelected="True"/>
+            <ComboBoxItem Content="Бюджет"/>
+            <ComboBoxItem Content="Контракт"/>
+        </ComboBox>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="20">
+            <Button Content="Схранить" Click="Save_Click"/>
+            <Button Content="Назад" ContextMenuClosing="No_Click" Click="No_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
